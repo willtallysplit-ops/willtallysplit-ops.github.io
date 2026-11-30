@@ -1,0 +1,16 @@
+{
+  "name": "TallySplit",
+  "short_name": "TallySplit",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#F6F7F3",
+  "theme_color": "#1B7D52",
+  "icons": [
+    {
+      "src": "/app/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

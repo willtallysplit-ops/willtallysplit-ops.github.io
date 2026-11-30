@@ -1,0 +1,3 @@
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="9dfa2ab7-b3fb-4801-92f0-dd9f7782dbfc",_sentryDebugIdIdentifier="sentry-dbid-9dfa2ab7-b3fb-4801-92f0-dd9f7782dbfc")}catch(e){}
+var SENTRY_RELEASE;SENTRY_RELEASE={name: "TallySplit", version: "1.0.0"};
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var t=r(d[0]),n=r(d[1]),u=r(d[2]);function c(){const{groupId:c,memberId:o}=(0,t.useLocalSearchParams)();return(0,u.jsx)(n.MemberScreen,{groupId:c,memberId:o})}},771,[799,808,6]);
